@@ -11,7 +11,7 @@ Muhammed Bera ERKAYA, Deniz YILDIZ, Kevser SURGUVEC, Nisan ÇANDIR
 ## **Feature List:**
 
 
-## **Vision Statement:**
+## **Vision Statement:**knlnl
 
 
 
