@@ -36,13 +36,10 @@ In this projects we create a web page and maybe an application of that page that
 
 5.If student past the test,student collect that test's score.(students total score starts from 0 and scores added to total score)
 
-### Auditioner Send Request:
-1.
-2.
-3.
-4.
-5.
-6.
+### See My Results:
+1.User clicks on MyAnswers tab
+
+2.The page shows past tests user tap,the user^s answers and correct answers,and explanation of the answers is displayed
 ### Check My Scores:
 1.User clicks on MyScores tab
 
