@@ -52,7 +52,9 @@ In this projects we create a web page and maybe an application of that page that
 ### See My Results:
 1.User clicks on MyAnswers tab
 
-2.The page shows past tests user tap,the user^s answers and correct answers,and explanation of the answers is displayed
+2.The page shows past tests user tap,the user's answers and correct answers
+
+3.An explanation of the questions right answers are displayed
 ### Check My Scores:
 1.User clicks on MyScores tab
 
