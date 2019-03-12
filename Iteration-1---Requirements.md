@@ -45,11 +45,11 @@ Muhammed Bera ERKAYA, Deniz YILDIZ, Kevser SURGUVEC, Nisan ÇANDIR
 asdasdas
 
 ### Backend:
-asda
+* JavaScript , .NET
 ### Frontend:
-asda
+* CSS, HTML
 ### Database:
-asdas
+* SQL
 ### Deployment:
 asda
 asdasd
