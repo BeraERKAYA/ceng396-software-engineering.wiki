@@ -4,15 +4,15 @@ Muhammed Bera ERKAYA, Deniz YILDIZ, Kevser SURGUVEC, Nisan ÇANDIR
 
 
 ## **Table of Contents:**
-* [Feature List:](#Feature List: "Goto Feature List:")
+* [Feature List](#Feature List "Goto Feature List")
 
-* [Vision Statement:](#Vision Statement: "Goto Vision Statement:")
+* [Vision Statement](#Vision Statement "Goto Vision Statement")
 
-* [Domain Analysis:](#Domain Analysis: "Goto Domain Analysis:")
+* [Domain Analysis](#Domain Analysis "Goto Domain Analysis")
 
-* [UI Sketches:](#UI Sketches: "Goto UI Sketches:")
+* [UI Sketches](#UI Sketches "Goto UI Sketches")
 
-* [Key Use Cases:](#Key Use Cases: "Goto Key Use Cases:")
+* [Key Use Cases](#Key Use Cases "Goto Key Use Cases")
 
 
 
