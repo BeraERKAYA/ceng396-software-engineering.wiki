@@ -29,7 +29,7 @@ In this projects we create a web page and maybe an application of that page that
 
 2.Website sends to registration code
 
-3. User enters the registration code
+3.User enters the registration code
 
 4.User logs in
 
