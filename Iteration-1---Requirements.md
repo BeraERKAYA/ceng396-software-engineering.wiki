@@ -26,17 +26,29 @@ In this projects we create a web page and maybe an application of that page that
 ## **Key Use Cases:**
 ### Record Scale:
 1.User registration
+
 2.Website sends to registration code
+
 3. User enters the registration code
+
 4.User logs in
+
 5.User accesses topics
+
 6.User answers quiz questions
+
 7.Website check the answer
+
 8.User passes the next topics
+
 9.User  finishes topics
+
 10.User starts general quiz
+
 11.Website checks answer
+
 12.Website gives certificate
+
 
 ### Taking Tests:
 1.Student finishes the lectures from that level they are in
