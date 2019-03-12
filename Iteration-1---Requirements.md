@@ -4,7 +4,7 @@ Muhammed Bera ERKAYA, Deniz YILDIZ, Kevser SURGUVEC, Nisan ÇANDIR
 
 
 ## **Table of Contents:**
-* [Feature-List](#Feature-List "Goto Feature-List")
+* [Feature List](#Feature-List "Goto Feature-List")
 
 * [Vision Statement](#Vision Statement "Goto Vision Statement")
 
