@@ -25,13 +25,13 @@ In this projects we create a web page and maybe an application of that page that
 
 ## **Key Use Cases:**
 
-### Record Scale:
-1.
-2.
-3.
-4.
-5.
-6.
+### Taking Tests:
+1.Student finishes the lectures from that level they are in
+2.Student starts the quiz
+3.Each quiz has 10 question,each question has 10 points,100 points in total
+4.If student a student answers less then 3 questions wrong student has to retake the test
+5.If student past the test,student collect that test's score.(students total score starts from 0 and scores added to total score)
+
 ### Auditioner Send Request:
 1.
 2.
