@@ -27,27 +27,23 @@ In this projects we create a web page and maybe an application of that page that
 ### Record Scale:
 1.User registration
 
-2.Website sends to registration code
+2.User logs in
 
-3.User enters the registration code
+3.User accesses topics
 
-4.User logs in
+4.User answers quiz questions
 
-5.User accesses topics
+5.Website check the answer
 
-6.User answers quiz questions
+6.User passes the next topics
 
-7.Website check the answer
+7.User  finishes topics
 
-8.User passes the next topics
+8.User starts general quiz
 
-9.User  finishes topics
+9.Website checks answer
 
-10.User starts general quiz
-
-11.Website checks answer
-
-12.Website gives certificate
+10.Website gives certificate
 
 
 ### Taking Tests:
