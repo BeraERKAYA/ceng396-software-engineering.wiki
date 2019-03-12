@@ -13,24 +13,19 @@ Muhammed Bera ERKAYA, Deniz YILDIZ, Kevser SURGUVEC, Nisan ÇANDIR
 * [Architecture](#Architecture "Goto Architecture")
 
 
-
-
-
-## **Feature List:**
-
-
 ## **Vision Statement:**
 
 In this projects we create a web page and maybe an application of that page that teaches freshman year students C programming language level by level.The students first should login their information and register into the website.We store the student informations in a database.First level is the easiest level and last level is the hardest.We give lectures about the C programming language and then test students after every lecture and if a student gives %70 of the answers correct from the test,the student can past to the next level.We store students total scores in the database also.If the student can not past the test, the student has to take the test again.After passing the last level and the last test,we goal to give students certificate via their email adresses and send their scores.If a student logs out during a level, student can login to the site from where they left.
 
 
+## **Feature List:**
 
 
 ## **Domain Analysis:**
 
 
 ## **UML Use Case Diagram:**
-![-](https://s16.directupload.net/images/190312/6n4frorv.jpg "Title is UML Use Case Diagram")
+![-](https://s17.directupload.net/images/190312/k8zyrbjw.png "Title is UML Use Case Diagram")
 
 ## **UI Sketches:**
 
