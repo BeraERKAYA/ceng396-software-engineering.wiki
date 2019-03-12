@@ -31,7 +31,7 @@ In this projects we create a web page and maybe an application of that page that
 
 ## **UML Use Case Diagram:**
 
-
+![UML Use Case Diagram](https://i.hizliresim.com/lqDa5p.jpg)
 ## **UI Sketches:**
 
 
