@@ -81,7 +81,3 @@ asdasdas
 * CSS, HTML
 ### Database:
 * SQL
-### Deployment:
-asda
-asdasd
-asdad
