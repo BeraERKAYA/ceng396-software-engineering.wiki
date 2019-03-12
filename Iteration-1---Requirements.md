@@ -10,6 +10,7 @@ Muhammed Bera ERKAYA, Deniz YILDIZ, Kevser SURGUVEC, Nisan ÇANDIR
 * [UI Sketches](#UI-Sketches "Goto UI Sketches")
 * [Key Use Cases](#Key-Use-Cases "Goto Key Use Cases")
 * [Architecture](#Architecture "Goto Architecture")
+* [UML Use Case Diagram](#UML-Use-Case-Diagram "Goto UML Use Case Diagram")
 
 
 
@@ -27,7 +28,7 @@ In this projects we create a web page and maybe an application of that page that
 ## **Domain Analysis:**
 
 
-## **UML Use Case Diagram**
+## **UML Use Case Diagram:**
 
 
 ## **UI Sketches:**
