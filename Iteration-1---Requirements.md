@@ -41,6 +41,7 @@ In this projects we create a web page and maybe an application of that page that
 6.
 ### Check My Scores:
 1.User clicks on MyScores tab
+
 2.A graph is displayed showing the users current and past scores
 
 ### Check LeaderBoards:
