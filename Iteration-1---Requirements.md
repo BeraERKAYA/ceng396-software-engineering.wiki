@@ -4,7 +4,7 @@ Muhammed Bera ERKAYA, Deniz YILDIZ, Kevser SURGUVEC, Nisan ÇANDIR
 
 
 ## **Table of Contents:**
-* [Feature List](#Feature-List "Goto Feature List")
+
 * [Vision Statement](#Vision-Statement "Goto Vision Statement")
 * [Domain Analysis](#Domain-Analysis "Goto Domain Analysis")
 * [UML Use Case Diagram](#UML-Use-Case-Diagram "Goto UML Use Case Diagram")
@@ -26,9 +26,10 @@ In this projects we create a web page and maybe an application of that page that
 ![-](https://s17.directupload.net/images/190312/k8zyrbjw.png "Title is UML Use Case Diagram")
 
 ## **UI Sketches:**
-
+![-](https://s16.directupload.net/images/190313/qg9m8f9s.jpg "Title is UI Sketches")
 
 ## **Key Use Cases:**
+
 ### Record Scale:
 1.User registration
 
