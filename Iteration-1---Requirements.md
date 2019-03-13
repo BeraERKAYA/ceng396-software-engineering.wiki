@@ -80,8 +80,10 @@ In this projects we create a web page and maybe an application of that page that
 
 
 ### Backend:
-* JavaScript , .NET
+* JavaScript ,
+  .NET
 ### Frontend:
-* CSS, HTML
+* CSS, 
+  HTML
 ### Database:
 * SQL
