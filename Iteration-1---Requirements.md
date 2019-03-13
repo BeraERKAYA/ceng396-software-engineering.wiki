@@ -75,12 +75,10 @@ In this projects we create a web page and maybe an application of that page that
 
 2.A graph is displayed showing the users current and past scores
 
-### Check LeaderBoards:
-1.
-2.
+
 
 ## **Architecture:**
-asdasdas
+
 
 ### Backend:
 * JavaScript , .NET
