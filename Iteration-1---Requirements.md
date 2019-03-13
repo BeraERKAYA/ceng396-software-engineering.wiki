@@ -1,6 +1,9 @@
 ## **Team Members:**
 
-Muhammed Bera ERKAYA, Deniz YILDIZ, Kevser SURGUVEC, Nisan ÇANDIR
+* Muhammed Bera ERKAYA
+* Deniz YILDIZ
+* Kevser SURGUVEC
+* Nisan ÇANDIR
 
 
 ## **Table of Contents:**
@@ -80,10 +83,10 @@ In this projects we create a web page and maybe an application of that page that
 
 
 ### Backend:
-* JavaScript
-* .NET
+*  JavaScript
+*  .NET
 ### Frontend:
-* CSS
+*  CSS
 *  HTML
 ### Database:
-* SQL
+*  MySQL
