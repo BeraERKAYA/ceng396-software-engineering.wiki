@@ -54,13 +54,13 @@ In this projects we create a web page and maybe an application of that page that
 
 
 ### Taking Tests:
-1.User finishes the lectures from that level they are in
+1.User takes lectures
 
-2.User starts the quiz
+2.User starts the quiz after taking the lessons
 
 3.Each quiz has 10 question,each question has 10 points,100 points in total
 
-4.If an user answers less then 3 questions wrong user has to retake the test
+4.If user answers less then 3 questions wrong, user has to retake the test
 
 5.If user pasts the test,user collects that test's score.(user's total score starts from 0 and scores added to total score)
 
