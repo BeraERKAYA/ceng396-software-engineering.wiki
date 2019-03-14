@@ -39,7 +39,7 @@ If the user answers at least seventy percent of the questions in the quiz correc
 
 After the user has completed the quiz, the user will be able to see how many correct answers are in the score table. Thus, user going to check own knowledge. When the user checks the wrong answers, an explanation of the questions right answers are displayed.
 
-Our website or app store students’ total scores in the database.
+Our website store students’ total scores in the database.
 
 If a student logs out during a level, student can login to the site from where they left.
 
