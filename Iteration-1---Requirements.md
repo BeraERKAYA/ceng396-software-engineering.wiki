@@ -45,7 +45,7 @@ If a student logs out during a level, student can login to the site from where t
 
 After the user completes all the lecture levels, our site will send the user’s total scores and a certificate to the user's email address.
 
-When designing our site, we use JavaScript and .NET Framework on the backend, and we use CSS and HTML on the frontend. Our database will be kept in MySQL.
+When designing our site, we use C# and .NET Framework on the backend, and we use CSS and HTML on the frontend. Our database will be kept in MySQL.
 
 
 ## **UML Use Case Diagram:**
@@ -106,7 +106,7 @@ When designing our site, we use JavaScript and .NET Framework on the backend, an
 
 
 ### Backend:
-*   c#
+*   C#
 *  .NET
 ### Frontend:
 *  CSS
