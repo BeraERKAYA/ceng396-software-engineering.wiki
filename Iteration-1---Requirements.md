@@ -27,7 +27,7 @@ After passing the last level and the last test, we goal to give students certifi
 
 
 ## **Domain Analysis:**
-Our website or app will be relevant with in the first year students to teach them Phyton programming language.
+Our website will be relevant with in the first year students to teach them Phyton programming language.
 Types of users may be first year students. User should login informations (name, surname, user name, email, password) and will be register into the site. 
 
 Users will learn Phyton programming courses according to the levels. These levels will also include lectures of Phyton programming. The lecture will become more difficult as the levels progress.
@@ -106,7 +106,7 @@ When designing our site, we use JavaScript and .NET Framework on the backend, an
 
 
 ### Backend:
-*  JavaScript
+*   c#
 *  .NET
 ### Frontend:
 *  CSS
