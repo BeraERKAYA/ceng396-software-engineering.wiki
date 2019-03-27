@@ -1,5 +1,4 @@
 ## **Team Members:**
-
 * Muhammed Bera ERKAYA
 * Deniz YILDIZ
 * Kevser SURGUVEC
@@ -7,7 +6,6 @@
 
 
 ## **Table of Contents:**
-
 * [Vision Statement](#Vision-Statement "Goto Vision Statement")
 * [Domain Analysis](#Domain-Analysis "Goto Domain Analysis")
 * [UML Use Case Diagram](#UML-Use-Case-Diagram "Goto UML Use Case Diagram")
