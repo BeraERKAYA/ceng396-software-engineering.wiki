@@ -10,7 +10,8 @@
 * [Vision Statement](#Vision-Statement "Goto Vision Statement")
 * [Domain Analysis](#Domain-Analysis "Goto Domain Analysis")
 * [UI Sketches](#UI-Sketches "Goto UI Sketches")
-
+* [UML Class Diagram](#UML-Class-Diagram "Goto UML Class Diagram")
+* [Key Use Cases](#Key-Use-Cases "Goto Key Use Cases")
 
 ## **Vision Statement:**
 
@@ -49,5 +50,51 @@ When designing our site, we use C# and .NET Framework on the backend, and we use
 ![-](https://s16.directupload.net/images/190313/qg9m8f9s.jpg "Title is UI Sketches")
 
 
-## **Class Diagram:**
+## ** UML Class Diagram:**
 ![20190327_192313](https://user-images.githubusercontent.com/40786928/55094576-b1032c80-50c7-11e9-9047-a6bb4a7bfe69.jpg)
+
+## **Key Use Cases:**
+
+### Record Scale:
+1.User registration
+
+2.User logs in
+
+3.User accesses topics
+
+4.User answers quiz questions
+
+5.Website check the answer
+
+6.User passes the next topics
+
+7.User  finishes topics
+
+8.User starts general quiz
+
+9.Website checks answer
+
+10.Website gives certificate
+
+
+### Taking Tests:
+1.User takes lectures
+
+2.User starts the quiz after taking the lessons
+
+3.Each quiz has 10 question,each question has 10 points,100 points in total
+
+4.If user answers less then 3 questions wrong, user has to retake the test
+
+5.If user pasts the test,user collects that test's score.(user's total score starts from 0 and scores added to total score)
+
+### See My Results:
+1.User clicks on MyAnswers tab
+
+2.The page shows past tests user tap,the user's answers and correct answers
+
+3.An explanation of the questions right answers are displayed
+### Check My Scores:
+1.User clicks on MyScores tab
+
+2.A graph is displayed showing the users current and past scores
