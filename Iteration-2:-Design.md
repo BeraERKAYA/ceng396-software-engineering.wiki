@@ -25,9 +25,9 @@ After passing the last level and the last test, we goal to give students certifi
 ## **Feature List:**
 * The core feature of our project is for a user to **do quiz a scale into the app and receive a standardized score representing how well that scale was quizzed**. We'll be writing algorithms to:
 
-   *detect what scale the user quizzed
-   *determine how accurately the scale was quizzed
-   *give the user feedback on what went wrong in their quizzing
+              *detect what scale the user quizzed
+              *determine how accurately the scale was quizzed
+              *give the user feedback on what went wrong in their quizzing
 
 ## **Domain Analysis:**
 Our website will be relevant with in the first year students to teach them Phyton programming language.
