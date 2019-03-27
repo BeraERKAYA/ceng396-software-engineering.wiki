@@ -24,7 +24,6 @@ After passing the last level and the last test, we goal to give students certifi
 ## **Feature List:**
 
 * The core feature of our project is for a user to **do quiz a scale into the web site and receive a standardized score representing how well that scale was quizzed**. We'll be writing algorithms to:
-
   * detect what scale the user quizzed
   * determine how accurately the scale was quizzed
   * give the user feedback on what went wrong in their quizzing
@@ -36,22 +35,15 @@ After passing the last level and the last test, we goal to give students certifi
 ## **Domain Analysis:**
 Our website will be relevant with in the first year students to teach them Phyton programming language.
 Types of users may be first year students. User should login informations (name, surname, user name, email, password) and will be register into the site. 
-
 Users will learn Phyton programming courses according to the levels. These levels will also include lectures of Phyton programming. The lecture will become more difficult as the levels progress.
-
 Users will start using the site from the first level.
 After the user finishes the first level, a quiz will come to the user.
 Quizzes will consist of 10 questions.
 If the user answers at least seventy percent of the questions in the quiz correctly, user will have access to the next topic. If the user cannot answer at least seventy percent of the questions in the quiz correctly, the user will have to solve the test again.
-
 After the user has completed the quiz, the user will be able to see how many correct answers are in the score table. Thus, user going to check own knowledge. When the user checks the wrong answers, an explanation of the questions right answers are displayed.
-
 Our website store students’ total scores in the database.
-
 If a student logs out during a level, student can login to the site from where they left.
-
 After the user completes all the lecture levels, our site will send the user’s total scores and a certificate to the user's email address.
-
 When designing our site, we use C# and .NET Framework on the backend, and we use CSS and HTML on the frontend. Our database will be kept in MySQL.
 
 
