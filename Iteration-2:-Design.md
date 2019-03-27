@@ -5,6 +5,7 @@
 * Kevser SURGUVEC
 * Nisan ÇANDIR
 
+
 ## **Table of Contents:**
 
 * [Vision Statement](#Vision-Statement "Goto Vision Statement")
@@ -23,6 +24,7 @@ We store students total scores in the database also. If the student can not past
 After passing the last level and the last test, we goal to give students certificate via their email adresses and send their scores. If a student logs out during a level, student can login to the site from where they left.
 
 ## **Feature List:**
+
 * The core feature of our project is for a user to **do quiz a scale into the web site and receive a standardized score representing how well that scale was quizzed**. We'll be writing algorithms to:
 
   * detect what scale the user quizzed
@@ -59,7 +61,9 @@ When designing our site, we use C# and .NET Framework on the backend, and we use
 
 ## **UML Class Diagram:**
 ![20190327_205657](https://user-images.githubusercontent.com/40786928/55100750-a6e72b00-50d3-11e9-8a18-68344585da6e.jpg)
-Functions of Class Diagram:
+
+
+## Functions of Class Diagram:
 
 -->submit():puts new use's informations into the database and opens the list of levels page.
 
