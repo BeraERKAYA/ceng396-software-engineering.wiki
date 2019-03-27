@@ -59,39 +59,39 @@ When designing our site, we use C# and .NET Framework on the backend, and we use
 
 * submit():puts new use's informations into the database and opens the list of levels page.
 
--->login()checks user's information from database.If the searched information is in the database, shows the list of levels page.
+* login()checks user's information from database.If the searched information is in the database, shows the list of levels page.
 
--->signup():shows the submit page
+* signup():shows the submit page
 
--->checklevels():checks the checkboxes from level lists if the user read the lessons.
+* checklevels():checks the checkboxes from level lists if the user read the lessons.
 
--->checkquizzes():checks the checkboxes from the quiz list if the user took the quiz and completed it.
+* checkquizzes():checks the checkboxes from the quiz list if the user took the quiz and completed it.
 
--->showlevels():shows the list of levels
+* showlevels():shows the list of levels
 
--->showquizzes():show the list of quizzes
+* showquizzes():show the list of quizzes
 
--->showsubjects():show the lesson subjects of that level.
+* showsubjects():show the lesson subjects of that level.
 
--->enterquiz():shows quiz questions when clicked.
+* enterquiz():shows quiz questions when clicked.
 
--->showquestions():shows questions on the quiz page
+* showquestions():shows questions on the quiz page
 
--->takeanswers():stores the answers user entered
+* takeanswers():stores the answers user entered
 
--->submitanswers():stores the answers user entered to the database
+* submitanswers():stores the answers user entered to the database
 
--->cancel():logs out of questions page
+* cancel():logs out of questions page
 
--->showscores():shows only level scores of the user.
+* showscores():shows only level scores of the user.
 
--->showtotalscore():shows total score
+* showtotalscore():shows total score
 
--->showuserinfo():takes user information from database and shows it into the screen
+* showuserinfo():takes user information from database and shows it into the screen
 
--->showmyscore():shows total score to users account
+* showmyscore():shows total score to users account
 
--->logout():log out of the website
+* logout():log out of the website
 
 
 ## **Key Use Cases:**
