@@ -1,10 +1,8 @@
 ## **Team Members:**
-
 * Muhammed Bera ERKAYA
 * Deniz YILDIZ
 * Kevser SURGUVEC
 * Nisan ÇANDIR
-
 
 ## **Table of Contents:**
 
