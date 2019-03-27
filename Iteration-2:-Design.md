@@ -13,8 +13,9 @@
 * [Domain Analysis](#Domain-Analysis "Goto Domain Analysis")
 * [UI Sketches](#UI-Sketches "Goto UI Sketches")
 * [UML Class Diagram](#UML-Class-Diagram "Goto UML Class Diagram")
-* [Functions of Class Diagram](#Functions-of-Class-Diagram "Goto UML Class Diagram")
+* [Functions of Class Diagram](#Functions-of-Class-Diagram "Goto Functions of Class Diagram")
 * [Key Use Cases](#Key-Use-Cases "Goto Key Use Cases")
+* [Architecture](#Architecture "Goto Architecture")
 
 ## **Vision Statement:**
 
