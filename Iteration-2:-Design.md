@@ -15,7 +15,6 @@
 * [Architecture](#Architecture "Goto Architecture")
 
 ## **Vision Statement:**
-
 In this projects we create a web page and maybe an application of that page that teaches freshman year students Phyton programming language level by level. The students first should login their information and register into the website. 
 
 We store the student informations in a database. First level is the easiest level and last level is the hardest. We give lectures about the Phyton programming language and then test students after every lecture and if a student gives %70 of the answers correct from the test, the student can past to the next level. 
