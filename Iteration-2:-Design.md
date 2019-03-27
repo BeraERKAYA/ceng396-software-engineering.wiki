@@ -31,9 +31,9 @@ After passing the last level and the last test, we goal to give students certifi
   * determine how accurately the scale was quizzed
   * give the user feedback on what went wrong in their quizzing
 
-* User completed after Pyhton lecture notes, the quiz will appear. Seventy percent of the quiz questions correctly answer by user, user could go to the next topic.
-* As the user goes through the next lecture topics, quiz questions will become harder.
-* We'll be implementing a leaderboard of scores for users to see their own improvement. Once the user has completed the course, he will obtain the certificate of completion.
+* User completed after Pyhton lecture notes, the quiz will appear. **Seventy percent** of the quiz questions correctly answer by user, user could go to the next topic.
+* As the user goes through the next lecture topics, quiz questions **will become harder**.
+* We'll be implementing a **leaderboard** of scores for users to **see their own improvement**. Once the user has completed the course, he will obtain **the certificate** of completion.
 
 ## **Domain Analysis:**
 Our website will be relevant with in the first year students to teach them Phyton programming language.
