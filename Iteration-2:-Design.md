@@ -56,7 +56,7 @@ When designing our site, we use C# and .NET Framework on the backend, and we use
 
 
 ## **UML Class Diagram:**
-![20190327_192313](https://user-images.githubusercontent.com/40786928/55094576-b1032c80-50c7-11e9-9047-a6bb4a7bfe69.jpg)
+![20190327_205657](https://user-images.githubusercontent.com/40786928/55100750-a6e72b00-50d3-11e9-8a18-68344585da6e.jpg)
 
 ## **Key Use Cases:**
 
