@@ -57,6 +57,25 @@ When designing our site, we use C# and .NET Framework on the backend, and we use
 
 ## **UML Class Diagram:**
 ![20190327_205657](https://user-images.githubusercontent.com/40786928/55100750-a6e72b00-50d3-11e9-8a18-68344585da6e.jpg)
+Functions of Class Diagram:
+-->submit():puts new use's informations into the database and opens the list of levels page.
+-->login()checks user's information from database.If the searched information is in the database, shows the list of levels page.
+-->signup():shows the submit page
+-->checklevels():checks the checkboxes from level lists if the user read the lessons.
+-->checkquizzes():checks the checkboxes from the quiz list if the user took the quiz and completed it.
+-->showlevels():shows the list of levels
+-->showquizzes():show the list of quizzes
+-->showsubjects():show the lesson subjects of that level.
+-->enterquiz():shows quiz questions when clicked.
+-->showquestions():shows questions on the quiz page
+-->takeanswers():stores the answers user entered
+-->submitanswers():stores the answers user entered to the database
+-->cancel():logs out of questions page
+-->showscores():shows only level scores of the user.
+-->showtotalscore():shows total score
+-->showuserinfo():takes user information from database and shows it into the screen
+-->showmyscore():shows total score to users account
+-->logout():log out of the website
 
 ## **Key Use Cases:**
 
