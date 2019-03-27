@@ -4,7 +4,6 @@
 * Deniz YILDIZ
 * Kevser SURGUVEC
 * Nisan ÇANDIR
-
 ## **Table of Contents:**
 
 * [Vision Statement](#Vision-Statement "Goto Vision Statement")
