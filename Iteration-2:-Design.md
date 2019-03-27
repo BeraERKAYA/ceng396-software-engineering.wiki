@@ -57,7 +57,7 @@ When designing our site, we use C# and .NET Framework on the backend, and we use
 
 ## Functions of Class Diagram:
 
-*submit():puts new use's informations into the database and opens the list of levels page.
+**submit():puts new use's informations into the database and opens the list of levels page.
 
 -->login()checks user's information from database.If the searched information is in the database, shows the list of levels page.
 
