@@ -149,3 +149,13 @@ When designing our site, we use C# and .NET Framework on the backend, and we use
 1.User clicks on MyScores tab
 
 2.A graph is displayed showing the users current and past scores
+
+## **Architecture:**
+### Backend:
+*   C#
+*  .NET
+### Frontend:
+*  CSS
+*  HTML
+### Database:
+*  MySQL
