@@ -29,6 +29,8 @@ After passing the last level and the last test, we goal to give students certifi
   * determine how accurately the scale was quizzed
   * give the user feedback on what went wrong in their quizzing
 
+*User completed after Pyhton lecture notes, the quiz will appear. Seventy percent of the quiz questions correctly answer by user, user could go to the next topic.
+
 ## **Domain Analysis:**
 Our website will be relevant with in the first year students to teach them Phyton programming language.
 Types of users may be first year students. User should login informations (name, surname, user name, email, password) and will be register into the site. 
