@@ -8,6 +8,7 @@
 ## **Table of Contents:**
 
 * [Vision Statement](#Vision-Statement "Goto Vision Statement")
+* [Feature List](#Feature-List "Goto Feature List")
 * [Domain Analysis](#Domain-Analysis "Goto Domain Analysis")
 * [UI Sketches](#UI-Sketches "Goto UI Sketches")
 * [UML Class Diagram](#UML-Class-Diagram "Goto UML Class Diagram")
