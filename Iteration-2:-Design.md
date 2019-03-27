@@ -32,6 +32,7 @@ After passing the last level and the last test, we goal to give students certifi
   * give the user feedback on what went wrong in their quizzing
 
 *User completed after Pyhton lecture notes, the quiz will appear. Seventy percent of the quiz questions correctly answer by user, user could go to the next topic.
+* As the user goes through the next lecture topics, quiz questions will become harder.
 
 ## **Domain Analysis:**
 Our website will be relevant with in the first year students to teach them Phyton programming language.
