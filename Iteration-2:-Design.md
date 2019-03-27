@@ -5,6 +5,8 @@
 * Kevser SURGUVEC
 * Nisan ÇANDIR
 
+## **Table of Contents:**
+
 * [Vision Statement](#Vision-Statement "Goto Vision Statement")
 * [Domain Analysis](#Domain-Analysis "Goto Domain Analysis")
 * [UI Sketches](#UI-Sketches "Goto UI Sketches")
