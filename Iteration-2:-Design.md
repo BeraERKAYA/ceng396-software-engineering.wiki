@@ -53,7 +53,7 @@ ceng396-software-engineering/Untitled Diagram.jpg
       
 
 ## **UML Class Diagram:**
-![-](https://github.com/BeraERKAYA/ceng396-software-engineering/files/3018513/ojhhufyfyt.pdf)
+![Untitled Diagram](https://user-images.githubusercontent.com/40786928/55168569-1a487580-5184-11e9-8602-0b02200cbd51.jpg)
 
 
 
