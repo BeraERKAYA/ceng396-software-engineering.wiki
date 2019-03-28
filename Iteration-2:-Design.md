@@ -53,7 +53,7 @@ When designing our site, we use C# and .NET Framework on the backend, and we use
 
 
 ## **UML Class Diagram:**
-[ogıufg.pdf](https://github.com/BeraERKAYA/ceng396-software-engineering/files/3018500/ogiufg.pdf)
+![-](https://github.com/BeraERKAYA/ceng396-software-engineering/files/3018513/ojhhufyfyt.pdf)
 
 
 
