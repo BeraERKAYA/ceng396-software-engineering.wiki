@@ -47,7 +47,7 @@ When designing our site, we use C# and .NET Framework on the backend, and we use
 
 
 ## **UML Use Case Diagram:**
-[Untitled Diagram.drawio.pdf](https://github.com/BeraERKAYA/ceng396-software-engineering/files/3018262/Untitled.Diagram.drawio.pdf)
+[-](https://github.com/BeraERKAYA/ceng396-software-engineering/files/3018262/Untitled.Diagram.drawio.pdf)
 
 
 ## **UI Sketches:**
