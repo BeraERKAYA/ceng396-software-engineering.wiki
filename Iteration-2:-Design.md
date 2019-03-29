@@ -11,6 +11,7 @@
 * [Domain Analysis](#Domain-Analysis "Goto Domain Analysis")
 * [UI Sketches](#UI-Sketches "Goto UI Sketches")
 * [UML Class Diagram](#UML-Class-Diagram "Goto UML Class Diagram")
+* [Sequence Diagram](#sequence-diagram "Goto Sequence Diagram")
 * [Functions of Class Diagram](#Functions-of-Class-Diagram "Goto Functions of Class Diagram")
 * [Key Use Cases](#Key-Use-Cases "Goto Key Use Cases")
 * [Architecture](#Architecture "Goto Architecture")
@@ -54,6 +55,11 @@ When designing our site, we use C# and .NET Framework on the backend, and we use
 
 ## **UML Class Diagram:**
 ![Untitled Diagram](https://user-images.githubusercontent.com/40786928/55168569-1a487580-5184-11e9-8602-0b02200cbd51.jpg)
+
+
+## **Sequence Diagram:**
+![-](https://s17.directupload.net/images/190329/kjea532d.png)
+
 
 
 
