@@ -58,7 +58,8 @@ When designing our site, we use C# and .NET Framework on the backend, and we use
 
 
 ## **Sequence Diagram:**
-![-](https://s17.directupload.net/images/190329/kjea532d.png)
+
+![Sequence jpg-1](https://user-images.githubusercontent.com/40786928/55675574-753d4380-58cd-11e9-91ed-4ea41c716dcf.jpg)
 
 
 
