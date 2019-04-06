@@ -1,6 +1,5 @@
 ## **1. Introduction**
 
-
 * **I.** Purpose of the system
 * **II.** Scope of the system
 * **III.** Objectives and success criteria of the project
