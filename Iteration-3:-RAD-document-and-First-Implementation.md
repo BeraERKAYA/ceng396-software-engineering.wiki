@@ -51,7 +51,6 @@ All the infomation of the user will be saved in database and will be available t
   * **h.** Legal
 * **IV.** System models
   * **a.** Scenarios
-
 [scenerio.pdf](https://github.com/BeraERKAYA/ceng396-software-engineering/files/3050834/scenerio.pdf)
   * **b.** Use case model
   * **c.** Object model
