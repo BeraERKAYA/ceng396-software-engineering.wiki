@@ -59,6 +59,11 @@ All the infomation of the user will be saved in database and will be available t
 
 ![Object drawio-1](https://user-images.githubusercontent.com/40786928/55674678-55535300-58c0-11e9-862e-e267b82083e3.jpg)
   * **d.** Dynamic model
+
+Sequence Diagram:
+
+
+![Sequence jpg-1](https://user-images.githubusercontent.com/40786928/55675574-753d4380-58cd-11e9-91ed-4ea41c716dcf.jpg)
   * **e.** User interface—navigational paths and screen mock-ups
 
 ## **4. Glossary**
