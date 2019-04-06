@@ -52,8 +52,7 @@ All the infomation of the user will be saved in database and will be available t
 * **IV.** System models
   * **a.** Scenarios
 
-![scenerio-page-001](https://user-images.githubusercontent.com/40786928/55674158-63ea3c00-58b9-11e9-8f55-5f0db1d42b6f.jpg)
-  * **b.** Use case model
+![scenerio1-page-001](https://user-images.githubusercontent.com/40786928/55674810-1c1be280-58c2-11e9-9b83-4a27bc310d7f.jpg)
 ![Untitled Diagram drawio_1](https://user-images.githubusercontent.com/40786928/55169416-cccd0800-5185-11e9-8b61-9f8343cbd9d1.jpg)
 
   * **c.** Object model
