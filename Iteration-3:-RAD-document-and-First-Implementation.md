@@ -32,7 +32,9 @@ We aim to use more visuallity to the website to make it look more enjoyable and 
 * **II.** Functional requirements
 
 The Questions:will show the questions on the server,take answer from user,get true answer from database,compare two answers(by comminicating to score object) and show/assign the score to the user.
+
 The scores:should calculate scores according to the answer user gave and true answer from database.
+
 The levels:should be able to show the user lectures and quizzes. 
 * **III.** Non functional requirements
 
