@@ -2,16 +2,16 @@
 
 * **I.** Purpose of the system
 
-The purpose of this website is, users to learn C language programming and test/improve their knowledge of C language prıgramming.
+The purpose of this website is, users to learn Phyton language programming and test/improve their knowledge of C language prıgramming.
 * **II.** Scope of the system
 
-This website is developed to make people learn C language step by step(level by level) and test their knowledge at the end of every level.
+This website is developed to make people learn Phyton language step by step(level by level) and test their knowledge at the end of every level.
 * **III.** Objectives and success criteria of the project
 
 We provide a framework website that the user can see:
 *  Their own information(username,their total and level scores collected by solving questions.).
 * Questions pages that shows each question and their answers
-* Lesson pages that gives lectures about C language programming .
+* Lesson pages that gives lectures about Pyhton language programming .
 
 The outcome of the website,design and efficiency will be checked and measured every week,and every time it is updated.The new updates will be discussed by every project member.
 * **IV.** Definitions, acronyms, and abbreviations
