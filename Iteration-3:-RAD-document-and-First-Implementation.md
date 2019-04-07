@@ -2,7 +2,7 @@
 
 * **I.** Purpose of the system
 
-The purpose of this website is, users to learn Phyton language programming and test/improve their knowledge of C language prıgramming.
+The purpose of this website is, users to learn Phyton language programming and test/improve their knowledge of Pyhton language programming.
 * **II.** Scope of the system
 
 This website is developed to make people learn Phyton language step by step(level by level) and test their knowledge at the end of every level.
