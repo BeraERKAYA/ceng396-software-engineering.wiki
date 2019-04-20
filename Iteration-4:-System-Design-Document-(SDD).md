@@ -26,6 +26,11 @@ The purpose of this website is, users to learn Phyton language programming and t
 
 
 * **III.** Hardware/software mapping
+
+
+![20190420_213448](https://user-images.githubusercontent.com/40786928/56461146-89e20700-63b6-11e9-8338-d936dedb1b84.jpg)
+
+
 * **IV.** Persistent data management
 * **V.** Access control and security
 * **VI.** Global software control
