@@ -9,7 +9,7 @@ The purpose of this website is, users to learn Phyton language programming and t
 
 * The informations,scores of users and attributes of the website should be keep tracked and stored all the time and not be lost.These datas will not be available to all users and only required user will be able to access to their attributes.
 
-* The response time should not be slowed as number of users using the website increases.Incase of the system slowing down,the system should be able to use other server devices to increase performance.
+* The response time should not be slowed down as number of users using the website increases.Incase of the system slowing down,the system should be able to use other server devices to increase performance.
 * **III.** Definitions, acronyms, and abbreviations
 * **IV.** References
 * **V.** Overview
