@@ -9,9 +9,9 @@ The purpose of this website is, users to learn Phyton language programming and t
 * **IV.** References
 * **V.** Overview
 
-## **2. Current System**
+## **2. Current Software Architecture**
 
-## **3. Proposed System**
+## **3. Proposed Software Architecture**
 
 
 * **I.** Overview
@@ -22,4 +22,6 @@ The purpose of this website is, users to learn Phyton language programming and t
 * **VI.** Global software control
 * **VII.** Boundary conditions
 
+## **4. Subsystem Services**
 
+* Glossary
