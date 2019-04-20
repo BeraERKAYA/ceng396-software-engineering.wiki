@@ -21,6 +21,10 @@ The purpose of this website is, users to learn Phyton language programming and t
 
 * **I.** Overview
 * **II.** Subsystem decomposition
+
+![20190420_213352](https://user-images.githubusercontent.com/40786928/56461127-3c659a00-63b6-11e9-83e8-e5d0ab63f295.jpg)
+
+
 * **III.** Hardware/software mapping
 * **IV.** Persistent data management
 * **V.** Access control and security
