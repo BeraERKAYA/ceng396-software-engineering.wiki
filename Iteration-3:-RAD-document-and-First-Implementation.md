@@ -15,9 +15,19 @@ We provide a framework website that the user can see:
 
 The outcome of the website,design and efficiency will be checked and measured every week,and every time it is updated.The new updates will be discussed by every project member.
 ###  * **IV.** Definitions, acronyms, and abbreviations
+Important terms and concepts are listed here.
+### Sign Up
+User registers a system. In the meantime, two step verification is used.
+### Log In
+User logs in to the application.
+### Main Page
+Shows Log In and Sign Up. Just for displaying recipes
 ###  * **V.** References
+http://docwiki.embarcadero.com/RADStudio/Rio/en/Help_on_Help#Developer_Support_Services_and_Web_Site
+
+http://docwiki.embarcadero.com/RADStudio/Rio/en/Finding_information_(IDE_Tutorial)#Web-based_Product_Information
 ###  * **VI.** Overview
- 
+
 
 ## **2. Current System**
 
@@ -30,25 +40,35 @@ We aim to use more visuallity to the website to make it look more enjoyable and 
 
 ###  * **I.** Overview
 ###  * **II.** Functional requirements
-
 The Questions: will show the questions on the server,take answer from user,get true answer from database,compare two answers(by comminicating to score object) and show/assign the score to the user.
-
 The Scores: should calculate scores according to the answer user gave and true answer from database.
-
 The Levels: should be able to show the user lectures and quizzes. 
 ###  * **III.** Non functional requirements
-
  Users should be able to logout of the system anytime they want.The last level users were in before they left will be stored in database,so that the next time users login they can continue from the level they were in.The users will be able to logout while answering questions and continue were they were before they left.When users take quizzes,if they dont click register button the answers wont be saved.
 We will use ASP.NET frameworkand C#,HTML,CSS,JAVASCRIPT and Visual Studio framework.
 All the infomation of the user will be saved in database and will be available to only that user.
-  * **a.** Usability
-  * **b.** Reliability
-  * **c.** Performance
-  * **d.** Supportability
-  * **e.** Implementation
-  * **f.** Interface
-  * **g.** Packaging
-  * **h.** Legal
+ ###  * **a.** Usability
+* Every user should be able to have different pages and ID's based on their email address or user name.
+* In every level system should provide a quiz questions and the questions selected from question pool.
+* System will provide status messages to help user.
+* User should be able to see their score.
+ 
+###   * **b.** Reliability
+* Components of the project code will be tested alongside the implementation phase to ensure that they are functional.
+* The website will be tested with different user to ensure it is working.
+###   * **c.** Performance
+*Register users current level and taken courses and their grade will save in the database.
+*The website should be tidy to be understandable to users.
+###   * **d.** Supportability
+*The application must be run on web application.
+###   * **e.** Implementation
+* Project will be implemented in C#, using asp.net and MSsql database.
+###   * **f.** Interface
+
+###   * **g.** Packaging
+*Application packaging is a process of binding the relevant files and components to build a customized application for a customer.
+###   * **h.** Legal
+*The project will be active after taking the copyright
 ###  * **IV.** System models
   * **a.** Scenarios
 
@@ -67,5 +87,13 @@ Sequence Diagram:
   * **e.** User interface—navigational paths and screen mock-ups
 
 ## **4. Glossary**
+*abstraction:The classification of phenomena into concepts. See also modeling.
+*actor:External entity that needs to exchange information with the system. An actor can represent either a user role or another system.
+*bug:See fault.
+*end user:A role of the people who will use the delivered system.
+*exit condition:A condition that are satisfied after the completion of a use case.
+
+
+
 
 ***
