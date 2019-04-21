@@ -1,20 +1,32 @@
-## **1. Introduction**
+# ## **1. Introduction**
 
-* **I.** Purpose of the system
+## * **I.** Purpose of the system
 
 The purpose of this website is, users to learn Phyton language programming and test/improve their knowledge of Pyhton language programming.
-* **II.** Design goals
+## * **II.** Design goals
 
 * The website should be able to handle large number of users at the same time.Unexpected crashes ans interruptions in website will make users discorage for learning  and coming into the website.
 
 * The informations,scores of users and attributes of the website should be keep tracked and stored all the time and not be lost.These datas will not be available to all users and only required user will be able to access to their attributes.
 
 * The response time should not be slowed down as number of users using the website increases.Incase of the system slowing down,the system should be able to use other server devices to increase performance.
-* **III.** Definitions, acronyms, and abbreviations
-* **IV.** References
-* **V.** Overview
+## * **III.** Definitions, acronyms, and abbreviations
+Important terms and concepts are listed here.
+### *Sign Up
+User registers a system. In the meantime, two step verification is used.
+### *Log In
+User logs in to the application.
+### *Main Page
+Shows Log In and Sign Up. Just for displaying recipes
+## * **IV.** References
 
+http://docwiki.embarcadero.com/RADStudio/Rio/en/Help_on_Help#Developer_Support_Services_and_Web_Site
+http://docwiki.embarcadero.com/RADStudio/Rio/en/Finding_information_(IDE_Tutorial)#Web-based_Product_Information
+## * **V.** Overview
+This website helpful for education. It provide online courses level by level and in each level provide quizes with multiple quesitons. User can see their taken courses and current status with their grades.
 ## **2. Current Software Architecture**
+
+*This is a simple website used ASP.NET and C# framework,SQL Databases and HTML,CSS,JAVASCRIPT webdesign programmes. We aim to use more visuallity to the website to make it look more enjoyable and fun for the users.
 
 ## **3. Proposed Software Architecture**
 
@@ -32,10 +44,19 @@ The purpose of this website is, users to learn Phyton language programming and t
 
 
 * **IV.** Persistent data management
+    To manage data we will use MSsql which is database management system. We store users data in database. This provide security and consistency to our system.
+
 * **V.** Access control and security
+   With using database system data of the user only accesable from admin. Users can only see to their grades, taken courses, current status(course currently taking), and change in their personal info from their page.
 * **VI.** Global software control
+
 * **VII.** Boundary conditions
 
 ## **4. Subsystem Services**
 
-* Glossary
+### * Glossary
+*abstraction:The classification of phenomena into concepts. See also modeling.
+*actor:External entity that needs to exchange information with the system. An actor can represent either a user role or another system.
+*bug:See fault.
+*end user:A role of the people who will use the delivered system.
+*exit condition:A condition that are satisfied after the completion of a use case.
