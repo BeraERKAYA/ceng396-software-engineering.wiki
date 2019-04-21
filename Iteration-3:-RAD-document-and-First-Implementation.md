@@ -78,24 +78,24 @@ All the infomation of the user will be saved in database and will be available t
   * **c.** Object model
 
 ![Object drawio-1](https://user-images.githubusercontent.com/40786928/55674678-55535300-58c0-11e9-862e-e267b82083e3.jpg)
-  * **d.** Dynamic model
+   **d.** Dynamic model
 
 Sequence Diagram:
 
 
 ![Sequence jpg-1](https://user-images.githubusercontent.com/40786928/55675574-753d4380-58cd-11e9-91ed-4ea41c716dcf.jpg)
-  * **e.** User interface—navigational paths and screen mock-ups
+   **e.** User interface—navigational paths and screen mock-ups
 
 ## **4. Glossary**
-*abstraction:The classification of phenomena into concepts. See also modeling.
+* **abstraction**: The classification of phenomena into concepts. See also modeling.
 
-*actor:External entity that needs to exchange information with the system. An actor can represent either a user role or another system.
+* **actor**: External entity that needs to exchange information with the system. An actor can represent either a user role or another system.
 
-*bug:See fault.
+* **bug**: See fault.
 
-*end user:A role of the people who will use the delivered system.
+* **end user**: A role of the people who will use the delivered system.
 
-*exit condition:A condition that are satisfied after the completion of a use case.
+* **exit condition**: A condition that are satisfied after the completion of a use case.
 
 
 
