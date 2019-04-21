@@ -1,12 +1,12 @@
 ## **1. Introduction**
 
-## * **I.** Purpose of the system
+### * **I.** Purpose of the system
 
 The purpose of this website is, users to learn Phyton language programming and test/improve their knowledge of Pyhton language programming.
-* **II.** Scope of the system
+###  * **II.** Scope of the system
 
 This website is developed to make people learn Phyton language step by step(level by level) and test their knowledge at the end of every level.
-* **III.** Objectives and success criteria of the project
+###  * **III.** Objectives and success criteria of the project
 
 We provide a framework website that the user can see:
 *  Their own information(username,their total and level scores collected by solving questions.).
@@ -14,9 +14,9 @@ We provide a framework website that the user can see:
 * Lesson pages that gives lectures about Pyhton language programming .
 
 The outcome of the website,design and efficiency will be checked and measured every week,and every time it is updated.The new updates will be discussed by every project member.
-* **IV.** Definitions, acronyms, and abbreviations
-* **V.** References
-* **VI.** Overview
+###  * **IV.** Definitions, acronyms, and abbreviations
+###  * **V.** References
+###  * **VI.** Overview
  
 
 ## **2. Current System**
@@ -28,15 +28,15 @@ We aim to use more visuallity to the website to make it look more enjoyable and 
 ## **3. Proposed System**
 
 
-* **I.** Overview
-* **II.** Functional requirements
+###  * **I.** Overview
+###  * **II.** Functional requirements
 
 The Questions: will show the questions on the server,take answer from user,get true answer from database,compare two answers(by comminicating to score object) and show/assign the score to the user.
 
 The Scores: should calculate scores according to the answer user gave and true answer from database.
 
 The Levels: should be able to show the user lectures and quizzes. 
-* **III.** Non functional requirements
+###  * **III.** Non functional requirements
 
  Users should be able to logout of the system anytime they want.The last level users were in before they left will be stored in database,so that the next time users login they can continue from the level they were in.The users will be able to logout while answering questions and continue were they were before they left.When users take quizzes,if they dont click register button the answers wont be saved.
 We will use ASP.NET frameworkand C#,HTML,CSS,JAVASCRIPT and Visual Studio framework.
@@ -49,7 +49,7 @@ All the infomation of the user will be saved in database and will be available t
   * **f.** Interface
   * **g.** Packaging
   * **h.** Legal
-* **IV.** System models
+###  * **IV.** System models
   * **a.** Scenarios
 
 ![scenerio1-page-001](https://user-images.githubusercontent.com/40786928/55674810-1c1be280-58c2-11e9-9b83-4a27bc310d7f.jpg)
