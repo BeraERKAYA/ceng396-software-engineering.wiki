@@ -51,9 +51,8 @@ This website helpful for education. It provide online courses level by level and
    With using database system data of the user only accesable from admin. Users can only see to their grades, taken courses, current status(course currently taking), and change in their personal info from their page.
 * **VI.** Global software control
 
-* **VII.** Boundary conditions
-
-One of the main proposals of Boundary Conditions is to descibe how the whole system can be started. At First , just database and server mechanism should run because , that is the first thing to do from user. And if the user can click login  Button , website should run . If the website run before user  login , it would be a problem for speed of the system and user can not access  to quizzes.
+* **VII.** Boundary conditions 
+   One of the main proposals of Boundary Conditions is to descibe how the whole system can be started. At First , just database and server mechanism should run because , that is the first thing to do from user. And if the user can click login  Button , website should run . If the website run before user  login , it would be a problem for speed of the system and user can not access  to quizzes.
 ## **4. Subsystem Services**
 
 ### * Glossary
