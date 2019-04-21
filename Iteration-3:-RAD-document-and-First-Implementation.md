@@ -88,9 +88,13 @@ Sequence Diagram:
 
 ## **4. Glossary**
 *abstraction:The classification of phenomena into concepts. See also modeling.
+
 *actor:External entity that needs to exchange information with the system. An actor can represent either a user role or another system.
+
 *bug:See fault.
+
 *end user:A role of the people who will use the delivered system.
+
 *exit condition:A condition that are satisfied after the completion of a use case.
 
 
