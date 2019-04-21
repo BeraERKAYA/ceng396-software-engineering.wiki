@@ -47,44 +47,52 @@ The Levels: should be able to show the user lectures and quizzes.
  Users should be able to logout of the system anytime they want.The last level users were in before they left will be stored in database,so that the next time users login they can continue from the level they were in.The users will be able to logout while answering questions and continue were they were before they left.When users take quizzes,if they dont click register button the answers wont be saved.
 We will use ASP.NET frameworkand C#,HTML,CSS,JAVASCRIPT and Visual Studio framework.
 All the infomation of the user will be saved in database and will be available to only that user.
- ###   **a.** Usability
+ ###   **a.** **Usability**
 * Every user should be able to have different pages and ID's based on their email address or user name.
 * In every level system should provide a quiz questions and the questions selected from question pool.
 * System will provide status messages to help user.
 * User should be able to see their score.
  
-###    **b.** Reliability
+###    **b.** **Reliability**
 * Components of the project code will be tested alongside the implementation phase to ensure that they are functional.
 * The website will be tested with different user to ensure it is working.
-###    **c.** Performance
+###    **c.** **Performance**
 * Register users current level and taken courses and their grade will save in the database.
 * The website should be tidy to be understandable to users.
-###    **d.** Supportability
+###    **d.** **Supportability**
 * The application must be run on web application.
-###    **e.** Implementation
+###    **e.** **Implementation**
 * Project will be implemented in C#, using asp.net and MSsql database.
 ###    **f.** Interface
 
-###    **g.** Packaging
+###    **g.** **Packaging**
 * Application packaging is a process of binding the relevant files and components to build a customized application for a customer.
-###    **h.** Legal
+###    **h.** **Legal**
 * The project will be active after taking the copyright
 ###   **IV.** System models
-   **a.** Scenarios
+   **a.** **Scenarios**
 
 ![scenerio1-page-001](https://user-images.githubusercontent.com/40786928/55674810-1c1be280-58c2-11e9-9b83-4a27bc310d7f.jpg)
 ![Untitled Diagram drawio_1](https://user-images.githubusercontent.com/40786928/55169416-cccd0800-5185-11e9-8b61-9f8343cbd9d1.jpg)
 
-  * **c.** Object model
+  * **c.** **Object model**
 
 ![Object drawio-1](https://user-images.githubusercontent.com/40786928/55674678-55535300-58c0-11e9-862e-e267b82083e3.jpg)
-   **d.** Dynamic model
+   **d.** **Dynamic model**
 
 Sequence Diagram:
 
 
 ![Sequence jpg-1](https://user-images.githubusercontent.com/40786928/55675574-753d4380-58cd-11e9-91ed-4ea41c716dcf.jpg)
-   **e.** User interface—navigational paths and screen mock-ups
+
+   **e.** **User interface—navigational paths and screen mock-ups**
+![-](https://s16.directupload.net/images/190421/uirjxkbc.jpg "Log in")
+![-](https://s16.directupload.net/images/190421/whi37rxv.jpg "Verify Password")
+![-](https://s16.directupload.net/images/190421/jfqd37ly.jpg "Starting Lecture")
+![-](https://s16.directupload.net/images/190421/44rhuplz.jpg "Starting Quiz")
+![-](https://s16.directupload.net/images/190421/pwzl8y5c.jpg "CheckBox")
+![-](https://s16.directupload.net/images/190421/cstwnirq.jpg "Control of Percentage")
+![-](https://s16.directupload.net/images/190421/9oseu24t.jpg "GetCertificate")
 
 ## **4. Glossary**
 * **abstraction**: The classification of phenomena into concepts. See also modeling.
