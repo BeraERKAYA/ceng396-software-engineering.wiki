@@ -64,7 +64,7 @@ All the infomation of the user will be saved in database and will be available t
 ###    **e.** **Implementation**
 * Project will be implemented in C#, using asp.net and MSsql database.
 ###    **f.** Interface
-
+*We will use CSS and HTML5 for designing master page.
 ###    **g.** **Packaging**
 * Application packaging is a process of binding the relevant files and components to build a customized application for a customer.
 ###    **h.** **Legal**
