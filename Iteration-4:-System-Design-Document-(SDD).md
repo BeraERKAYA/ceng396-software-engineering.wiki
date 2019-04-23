@@ -31,7 +31,7 @@ http://docwiki.embarcadero.com/RADStudio/Rio/en/Finding_information_(IDE_Tutoria
 # **3. Proposed Software Architecture**
 
 
-     * **I.** Overview
+* **I.** Overview
 * This website helpful for education. It provide online courses level by level and in each level provide quizes with multiple quesitons. User can see their taken courses and current status with their grades.
 * **II.** Subsystem decomposition
 
