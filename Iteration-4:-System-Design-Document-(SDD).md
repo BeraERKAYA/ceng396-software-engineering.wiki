@@ -8,26 +8,6 @@
 * The website should be able to handle large number of users at the same time.Unexpected crashes ans interruptions in website will make users discorage for learning  and coming into the website.
 * The informations,scores of users and attributes of the website should be keep tracked and stored all the time and not be lost.These datas will not be available to all users and only required user will be able to access to their attributes.
 * The response time should not be slowed down as number of users using the website increases.Incase of the system slowing down,the system should be able to use other server devices to increase performance.
-IV. Definitions, acronyms, and abbreviations
-Important terms and concepts are listed here.
-Sign Up
-User registers a system. In the meantime, two step verification is used.
-Log In
-User logs in to the application.
-Main Page
-Shows Log In and Sign Up. Just for displaying recipes
-V. References
-http://docwiki.embarcadero.com/RADStudio/Rio/en/Help_on_Help#Developer_Support_Services_and_Web_Site
-http://docwiki.embarcadero.com/RADStudio/Rio/en/Finding_information_(IDE_Tutorial)#Web-based_Product_Information
-VI. Overview
-2. Current System 
-This is a simple website used ASP.NET and C# framework,SQL Databases and HTML,CSS,JAVASCRIPT webdesign programmes. We aim to use more visuallity to the website to make it look more enjoyable and fun for the users.
-3. Proposed System 
-I. Overview
-II. Functional requirements
-The Questions: will show the questions on the server,take answer from user,get true answer from database,compare two answers(by comminicating to score object) and show/assign the score to the user. The Scores: should calculate scores according to the answer user gave and true answer from database. The Levels: should be able to show the user lectures and quizzes.
-III. Non functional requirements
-Users should be able to logout of the system anytime they want.The last level users were in before they left will be stored in database,so that the next time users login they can continue from the level they were in.The users will be able to logout while answering questions and continue were they were before they left.When users take quizzes,if they dont click register button the answers wont be saved. We will use ASP.NET frameworkand C#,HTML,CSS,JAVASCRIPT and Visual Studio framework. All the infomation of the user will be saved in database and will be available to only that user.
 ### a. Usability 
 Every user should be able to have different pages and ID's based on their email address or user name.
 In every level system should provide a quiz questions and the questions selected from question pool.
