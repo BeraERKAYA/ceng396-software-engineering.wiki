@@ -8,26 +8,26 @@
 * The website should be able to handle large number of users at the same time.Unexpected crashes ans interruptions in website will make users discorage for learning  and coming into the website.
 * The informations,scores of users and attributes of the website should be keep tracked and stored all the time and not be lost.These datas will not be available to all users and only required user will be able to access to their attributes.
 * The response time should not be slowed down as number of users using the website increases.Incase of the system slowing down,the system should be able to use other server devices to increase performance.
-### a. Usability 
+   ### a. Usability 
 Every user should be able to have different pages and ID's based on their email address or user name.
 In every level system should provide a quiz questions and the questions selected from question pool.
 System will provide status messages to help user.
 User should be able to see their score.
-### b. Reliability 
+   ### b. Reliability 
 Components of the project code will be tested alongside the implementation phase to ensure that they are functional.
 The website will be tested with different user to ensure it is working.
-### c. Performance 
+   ### c. Performance 
 Register users current level and taken courses and their grade will save in the database.
 The website should be tidy to be understandable to users.
-### d. Supportability 
+   ### d. Supportability 
 The application must be run on web application.
-### e. Implementation 
+   ### e. Implementation 
 Project will be implemented in C#, using asp.net and MSsql database.
-### f. Interface
+   ### f. Interface
 *We will use CSS and HTML5 for designing master page.
-### g. Packaging 
+  ### g. Packaging 
 Application packaging is a process of binding the relevant files and components to build a customized application for a customer.
-### h. Legal 
+  ### h. Legal 
 The project will be active after taking the copyright
 
 ##  **III.** Definitions, acronyms, and abbreviations
