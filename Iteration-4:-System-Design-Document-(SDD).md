@@ -8,36 +8,6 @@
 * The website should be able to handle large number of users at the same time.Unexpected crashes ans interruptions in website will make users discorage for learning  and coming into the website.
 * The informations,scores of users and attributes of the website should be keep tracked and stored all the time and not be lost.These datas will not be available to all users and only required user will be able to access to their attributes.
 * The response time should not be slowed down as number of users using the website increases.Incase of the system slowing down,the system should be able to use other server devices to increase performance.
-
- Unwatch 
-3 
- Star 
-0 
- Fork 
-3 
-
-BeraERKAYA/ceng396-software-engineering 
- Code 
- Issues 2 
- Pull requests 0 
- Projects 1 
- Wiki 
- Insights 
-Iteration 3: RAD document and First Implementation
-Edit
-New Page
-denizyildizz edited this page just now · 27 revisions 
-1. Introduction 
-I. Purpose of the system
-The purpose of this website is, users to learn Phyton language programming and test/improve their knowledge of Pyhton language programming.
-II. Scope of the system
-This website is developed to make people learn Phyton language step by step(level by level) and test their knowledge at the end of every level.
-III. Objectives and success criteria of the project
-We provide a framework website that the user can see:
-Their own information(username,their total and level scores collected by solving questions.).
-Questions pages that shows each question and their answers
-Lesson pages that gives lectures about Pyhton language programming .
-The outcome of the website,design and efficiency will be checked and measured every week,and every time it is updated.The new updates will be discussed by every project member.
 IV. Definitions, acronyms, and abbreviations
 Important terms and concepts are listed here.
 Sign Up
@@ -58,26 +28,26 @@ II. Functional requirements
 The Questions: will show the questions on the server,take answer from user,get true answer from database,compare two answers(by comminicating to score object) and show/assign the score to the user. The Scores: should calculate scores according to the answer user gave and true answer from database. The Levels: should be able to show the user lectures and quizzes.
 III. Non functional requirements
 Users should be able to logout of the system anytime they want.The last level users were in before they left will be stored in database,so that the next time users login they can continue from the level they were in.The users will be able to logout while answering questions and continue were they were before they left.When users take quizzes,if they dont click register button the answers wont be saved. We will use ASP.NET frameworkand C#,HTML,CSS,JAVASCRIPT and Visual Studio framework. All the infomation of the user will be saved in database and will be available to only that user.
-    ### a. Usability 
+### a. Usability 
 Every user should be able to have different pages and ID's based on their email address or user name.
 In every level system should provide a quiz questions and the questions selected from question pool.
 System will provide status messages to help user.
 User should be able to see their score.
-    ### b. Reliability 
+### b. Reliability 
 Components of the project code will be tested alongside the implementation phase to ensure that they are functional.
 The website will be tested with different user to ensure it is working.
-    ### c. Performance 
+### c. Performance 
 Register users current level and taken courses and their grade will save in the database.
 The website should be tidy to be understandable to users.
-    ### d. Supportability 
+### d. Supportability 
 The application must be run on web application.
-    ### e. Implementation 
+### e. Implementation 
 Project will be implemented in C#, using asp.net and MSsql database.
-    ### f. Interface
+### f. Interface
 *We will use CSS and HTML5 for designing master page.
-    ### g. Packaging 
+### g. Packaging 
 Application packaging is a process of binding the relevant files and components to build a customized application for a customer.
-    ### h. Legal 
+### h. Legal 
 The project will be active after taking the copyright
 
 ##  **III.** Definitions, acronyms, and abbreviations
