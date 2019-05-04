@@ -1,5 +1,4 @@
 ## **1. Introduction**
-
 ###  **I.** Purpose of the system
 
 The purpose of this website is, users to learn Phyton language programming and test/improve their knowledge of Pyhton language programming.
