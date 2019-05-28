@@ -59,7 +59,7 @@ When designing our site, we use C# and .NET Framework on the backend, and we use
       
 
 ## **UML Class Diagram:**
-![Untitled Diagram](https://user-images.githubusercontent.com/40786928/55168569-1a487580-5184-11e9-8602-0b02200cbd51.jpg)
+![class (1)](https://user-images.githubusercontent.com/40786928/58518628-8feab500-81b8-11e9-9451-12f15f202d71.jpg)
 
 
 ## **Sequence Diagram:**
