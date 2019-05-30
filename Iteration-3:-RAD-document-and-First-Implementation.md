@@ -39,9 +39,12 @@ We aim to use more visuallity to the website to make it look more enjoyable and 
 
 ###   **I.** Overview
 ###   **II.** Functional requirements
-The Questions: will show the questions on the server,take answer from user,get true answer from database,compare two answers(by comminicating to score object) and show/assign the score to the user.
-The Scores: should calculate scores according to the answer user gave and true answer from database.
-The Levels: should be able to show the user lectures and quizzes. 
+User can not Access second level lessons and questions until user finishes st level and so on.
+User has to finish reading first level lectures to solve first level questions. 
+User has to finish solving 1st level questions to enter 2nd level lectures.
+So on.
+User can not get certificate until user finishes solving last level questions.
+
 ###   **III.** Non functional requirements
  Users should be able to logout of the system anytime they want.The last level users were in before they left will be stored in database,so that the next time users login they can continue from the level they were in.The users will be able to logout while answering questions and continue were they were before they left.When users take quizzes,if they dont click register button the answers wont be saved.
 We will use ASP.NET frameworkand C#,HTML,CSS,JAVASCRIPT and Visual Studio framework.
