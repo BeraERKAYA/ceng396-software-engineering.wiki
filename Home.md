@@ -25,7 +25,7 @@ When designing our site, we use C# and .NET Framework on the backend, and we use
 * Unıversity: Cankaya University
 * Semester: 2018-2019 Spring
 * Course: Ceng396-Software Engineering 
- 
+* [Course Page](https://piazza.com/cankaya.edu.tr/spring2019/ceng396/home)
 
 
 * [Home](https://github.com/BeraERKAYA/ceng396-software-engineering/wiki)
