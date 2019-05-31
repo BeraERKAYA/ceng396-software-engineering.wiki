@@ -1,5 +1,11 @@
 # Phyton Programming Language
-You can see the details below on the ***Iteration*** page.
+
+
+## **Team Members:**
+* Muhammed Bera ERKAYA
+* Deniz YILDIZ
+* Kevser SURGUVEC
+* Nisan ÇANDIR
 
 * [Home](https://github.com/BeraERKAYA/ceng396-software-engineering/wiki)
 
