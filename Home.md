@@ -32,4 +32,7 @@ When designing our site, we use C# and .NET Framework on the backend, and we use
 * [SDD-(System Design Document) Page ](https://github.com/BeraERKAYA/ceng396-software-engineering/wiki/Iteration-4:-System-Design-Document-(SDD))
 
 ## **V.** **Team Photo:**
-![](https://i.hizliresim.com/bvQGqV.jpg)
+![](https://imgyukle.com/i/kNzNky "Title is UI Sketches")
+
+![Team Photo](https://i.imgyukle.com/2019/05/31/kNzNky.jpg)
+
