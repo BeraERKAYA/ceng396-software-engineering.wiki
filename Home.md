@@ -1,4 +1,5 @@
-# Phyton Programming Language Website
+# Phyton 4 Fresh
+
 
 ##  **I.** Project Description
 
@@ -15,7 +16,9 @@ When designing our site, we use C# and .NET Framework on the backend, and we use
 
 
 
-## **II.** **Team Members:**
+## **II.** **Team Name & Members:**
+Team name: Bits and Bytes
+
 * Muhammed Bera ERKAYA
 * Deniz YILDIZ
 * Kevser SURGUVEC
