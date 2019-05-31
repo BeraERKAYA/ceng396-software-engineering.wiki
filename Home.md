@@ -31,3 +31,5 @@ When designing our site, we use C# and .NET Framework on the backend, and we use
 * [RAD-(Document and First Implementation) Page](https://github.com/BeraERKAYA/ceng396-software-engineering/wiki/Iteration-3:-RAD-document-and-First-Implementation)
 * [SDD-(System Design Document) Page ](https://github.com/BeraERKAYA/ceng396-software-engineering/wiki/Iteration-4:-System-Design-Document-(SDD))
 
+* [User-Manual](files/user-manual.pdf "User-Manual PDF")
+
