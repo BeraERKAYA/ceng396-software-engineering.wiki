@@ -21,6 +21,13 @@ When designing our site, we use C# and .NET Framework on the backend, and we use
 * Kevser SURGUVEC
 * Nisan ÇANDIR
 
+## **III.** **Course Information:**
+* Unıversity: Cankaya University
+* Semester: 2018-2019 Spring
+* Course: Ceng396-Software Engineering 
+ 
+
+
 * [Home](https://github.com/BeraERKAYA/ceng396-software-engineering/wiki)
 
 * [Iteration 1: Requirements](https://github.com/BeraERKAYA/ceng396-software-engineering/wiki/Iteration-1:-Requirements)
